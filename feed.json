@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "updated": "2026-12-18",
+  "series": [],
+  "items": [
+    {
+      "id": "feed-amiibo-samus-metroid-ravenous",
+      "name": "Samus - Metroid Ravenous",
+      "line": "amiibo",
+      "seriesID": "metroid",
+      "kind": "figure",
+      "releaseDate": "2027-01-28",
+      "status": "announced",
+      "source": "https://www.nintendo.com/us/amiibo/line-up/"
+    },
+    {
+      "id": "feed-amiibo-samus-metroid-suit",
+      "name": "Samus (Metroid Suit) - Metroid Ravenous",
+      "line": "amiibo",
+      "seriesID": "metroid",
+      "kind": "figure",
+      "releaseDate": "2027-01-28",
+      "status": "announced",
+      "source": "https://www.nintendo.com/us/amiibo/line-up/"
+    },
+    {
+      "id": "feed-amiibo-chozo-statue",
+      "name": "Chozo Statue - Metroid Ravenous",
+      "line": "amiibo",
+      "seriesID": "metroid",
+      "kind": "figure",
+      "releaseDate": "2027-01-28",
+      "status": "announced",
+      "source": "https://www.nintendo.com/us/amiibo/line-up/"
+    },
+    {
+      "id": "feed-amiibo-young-link",
+      "name": "Young Link - Ocarina of Time",
+      "line": "amiibo",
+      "seriesID": "the-legend-of-zelda",
+      "kind": "figure",
+      "releaseWindow": "2027",
+      "status": "announced",
+      "source": "https://www.nintendo.com/us/amiibo/detail/young-link-the-legend-of-zelda-ocarina-of-time-series/"
+    },
+    {
+      "id": "feed-amiibo-young-zelda",
+      "name": "Young Zelda - Ocarina of Time",
+      "line": "amiibo",
+      "seriesID": "the-legend-of-zelda",
+      "kind": "figure",
+      "releaseWindow": "2027",
+      "status": "announced",
+      "source": "https://www.nintendo.com/us/store/products/amiibo-young-zelda-the-legend-of-zelda-ocarina-of-time-series-127007/"
+    }
+  ]
+}
