@@ -15,7 +15,7 @@
     },
     {
       "id": "feed-amiibo-samus-metroid-suit",
-      "name": "Samus (Metroid Suit) - Metroid Ravenous",
+      "name": "Samus (Metroid Suit)",
       "line": "amiibo",
       "seriesID": "metroid",
       "kind": "figure",
@@ -25,7 +25,7 @@
     },
     {
       "id": "feed-amiibo-chozo-statue",
-      "name": "Chozo Statue - Metroid Ravenous",
+      "name": "Chozo Statue",
       "line": "amiibo",
       "seriesID": "metroid",
       "kind": "figure",
