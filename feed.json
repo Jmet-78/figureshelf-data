@@ -1,7 +1,14 @@
 {
   "version": 1,
   "updated": "2026-12-18",
-  "series": [],
+  "series": [
+    {
+      "id": "the-duskbloods",
+      "name": "The Duskbloods",
+      "line": "amiibo",
+      "color": "#5A1A2B"
+    }
+  ],
   "items": [
     {
       "id": "feed-amiibo-samus-metroid-ravenous",
@@ -52,6 +59,36 @@
       "releaseWindow": "2027",
       "status": "announced",
       "source": "https://www.nintendo.com/us/store/products/amiibo-young-zelda-the-legend-of-zelda-ocarina-of-time-series-127007/"
+    },
+    {
+      "id": "feed-amiibo-pteromus-duskbloods",
+      "name": "Pteromus, Keeper of the House of Night",
+      "line": "amiibo",
+      "seriesID": "the-duskbloods",
+      "kind": "figure",
+      "releaseWindow": "2027",
+      "status": "announced",
+      "source": "https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/"
+    },
+    {
+      "id": "feed-amiibo-mega-man-dual-override",
+      "name": "Mega Man - Dual Override",
+      "line": "amiibo",
+      "seriesID": "mega-man",
+      "kind": "figure",
+      "releaseDate": "2027-04-23",
+      "status": "preorder",
+      "source": "https://www.bestbuy.com/product/mega-man-dual-override-mega-man-amiibo-nintendo-switch-2/J7CX47Z648"
+    },
+    {
+      "id": "feed-amiibo-proto-man",
+      "name": "Proto Man",
+      "line": "amiibo",
+      "seriesID": "mega-man",
+      "kind": "figure",
+      "releaseDate": "2027-04-23",
+      "status": "preorder",
+      "source": "https://www.gamestop.com/consoles-hardware/nintendo-switch/nintendo-switch-amiibo/products/mega-man-dual-override-proto-man-amiibo/455554.html"
     }
   ]
 }
