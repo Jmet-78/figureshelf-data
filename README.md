@@ -6,9 +6,14 @@ The release feed for the Figure Shelf collector app. The app downloads `feed.jso
 - **Announced figures** show under "Coming soon" until their release date, then move into the checklist on that day.
 
 ## Rules
-- Only officially announced figures: the maker's own announcement or product page, or a major retailer's pre-order listing. No leaks, rumors or datamines.
-- Totaku: only figures confirmed on sale (status `released`), because that line rarely announces ahead.
-- Every item links its `source`.
+- Add a figure as soon as any of these shows it exists:
+  - the maker's own announcement or product page (Nintendo, Capcom, FromSoftware, ...);
+  - a pre-order or product listing at a major retailer (My Nintendo Store, GameStop, Best Buy, Target, Walmart, Amazon sold by Amazon), even with no date yet;
+  - reputable gaming press reporting an official reveal, such as a Nintendo Direct (Game Informer, IGN, Nintendo Life, Gematsu, Nintendo Wire, Polygon).
+- Never: leaks, rumors, datamines, insider posts, fan wikis or forum posts on their own.
+- No date yet: use `releaseWindow` in the source's words ("2027", "Spring 2027"). Placeholder dates like December 31 are ignored. When the game's launch date is official and the source says the amiibo launches with it, use that date.
+- Totaku: only figures confirmed on sale (status `released`), because that line shadow-drops and rarely announces.
+- Every item links its `source`; prefer the most official one available.
 - Never change an `id` without listing the old one in `formerIDs`, so people's records follow it.
 
 ## Format
