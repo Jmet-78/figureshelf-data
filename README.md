@@ -38,6 +38,9 @@ The release feed for the Figure Shelf collector app. The app downloads `feed.jso
   }]
 }
 ```
-Run `python3 tools/validate_feed.py feed.json` before committing.
+Run `python3 tools/validate_feed.py feed.json --previous <the feed before your change>` before committing. It checks the format, that sources are known stores, makers or press sites, that `links` are one product page per known store (not search or list pages), dates are sane, and that no figure was dropped or renamed without `formerIDs`.
+
+## Publishing
+The release check (a cloud task, 7am/11am/3pm/7pm ET) commits straight to `main` once the validator passes, so changes reach the app within hours. It opens a pull request instead when the validator fails, the push to `main` is refused, a change rests only on press coverage, or it would add or change a Totaku figure.
 
 Figure names and dates are facts from public announcements. No images are stored here.
