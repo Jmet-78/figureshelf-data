@@ -67,6 +67,9 @@ def main(path):
             errors.append(f"{where}: announced figures need releaseDate or releaseWindow")
         if not str(item.get("source", "")).startswith("https://"):
             errors.append(f"{where}: source must be an https link to the announcement or listing")
+        links = item.get("links", [])
+        if not isinstance(links, list) or not all(isinstance(l, str) and l.startswith("https://") for l in links):
+            errors.append(f"{where}: links must be a list of https store pages")
         for old in item.get("formerIDs", []):
             if not isinstance(old, str) or old == iid:
                 errors.append(f"{where}: formerIDs must be other ids")

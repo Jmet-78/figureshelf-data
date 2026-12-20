@@ -13,7 +13,8 @@ The release feed for the Figure Shelf collector app. The app downloads `feed.jso
 - Never: leaks, rumors, datamines, insider posts, fan wikis or forum posts on their own.
 - No date yet: use `releaseWindow` in the source's words ("2027", "Spring 2027"). Placeholder dates like December 31 are ignored. When the game's launch date is official and the source says the amiibo launches with it, use that date.
 - Totaku: only figures confirmed on sale (status `released`), because that line shadow-drops and rarely announces.
-- Every item links its `source`; prefer the most official one available.
+- Every item links its `source`: the figure's own page, never a line-up or category page. Prefer the maker's store page (My Nintendo Store) when it exists.
+- `links` lists the same figure's own product page at other major retailers (Best Buy, GameStop, Target, Walmart, Amazon sold by Amazon), one per store. The app shows a button for each.
 - Never change an `id` without listing the old one in `formerIDs`, so people's records follow it.
 
 ## Format
@@ -31,7 +32,8 @@ The release feed for the Figure Shelf collector app. The app downloads `feed.jso
     "releaseDate": "yyyy-mm-dd (North America)",
     "releaseWindow": "2027 (when there's no date yet)",
     "status": "announced | preorder | released",
-    "source": "https://...",
+    "source": "https://... (the figure's own page)",
+    "links": ["https://... (other stores' pages for this figure)"],
     "formerIDs": ["feed-old-placeholder"]
   }]
 }

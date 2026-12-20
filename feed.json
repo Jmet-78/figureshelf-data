@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "series": [
     {
       "id": "the-duskbloods",
@@ -17,8 +17,13 @@
       "seriesID": "metroid",
       "kind": "figure",
       "releaseDate": "2027-01-28",
-      "status": "announced",
-      "source": "https://www.nintendo.com/us/amiibo/line-up/"
+      "status": "preorder",
+      "source": "https://www.nintendo.com/us/store/products/amiibo-samus-metroid-ravenous-series-124723/",
+      "links": [
+        "https://www.target.com/p/amiibo-samus-metroid-ravenous-series/-/A-1013551486",
+        "https://www.walmart.com/ip/amiibo-Samus-Metroid-Ravenous-Series/20961269315",
+        "https://www.bestbuy.com/product/nintendo-amiibo-samus-metroid-ravenous-series-multi/J7GSL5J8YP"
+      ]
     },
     {
       "id": "feed-amiibo-samus-metroid-suit",
@@ -28,7 +33,7 @@
       "kind": "figure",
       "releaseDate": "2027-01-28",
       "status": "announced",
-      "source": "https://www.nintendo.com/us/amiibo/line-up/"
+      "source": "https://www.nintendo.com/us/store/products/metroid-ravenous-special-edition-128115/"
     },
     {
       "id": "feed-amiibo-chozo-statue",
@@ -37,8 +42,13 @@
       "seriesID": "metroid",
       "kind": "figure",
       "releaseDate": "2027-01-28",
-      "status": "announced",
-      "source": "https://www.nintendo.com/us/amiibo/line-up/"
+      "status": "preorder",
+      "source": "https://www.nintendo.com/us/store/products/amiibo-chozo-statue-metroid-ravenous-series-124725/",
+      "links": [
+        "https://www.target.com/p/amiibo-chozo-statue-metroid-ravenous-series/-/A-1013551487",
+        "https://www.walmart.com/ip/amiibo-Chozo-Statue-Metroid-Ravenous-Series/20961520220",
+        "https://www.bestbuy.com/product/nintendo-amiibo-chozo-statue-metroid-ravenous-series-multi/J7GSL5J8PY"
+      ]
     },
     {
       "id": "feed-amiibo-young-link",
@@ -48,7 +58,7 @@
       "kind": "figure",
       "releaseWindow": "2027",
       "status": "announced",
-      "source": "https://www.nintendo.com/us/amiibo/detail/young-link-the-legend-of-zelda-ocarina-of-time-series/"
+      "source": "https://www.nintendo.com/us/store/products/amiibo-young-link-the-legend-of-zelda-ocarina-of-time-series-127006/"
     },
     {
       "id": "feed-amiibo-young-zelda",
@@ -68,7 +78,10 @@
       "kind": "figure",
       "releaseWindow": "2027",
       "status": "announced",
-      "source": "https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/"
+      "source": "https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/",
+      "links": [
+        "https://www.gamestop.com/consoles-hardware/nintendo-switch/nintendo-switch-amiibo/products/the-duskbloods-series-pteromus-keeper-of-the-house-of-night-amiibo/451656.html"
+      ]
     },
     {
       "id": "feed-amiibo-mega-man-dual-override",
@@ -78,7 +91,10 @@
       "kind": "figure",
       "releaseDate": "2027-04-23",
       "status": "preorder",
-      "source": "https://www.bestbuy.com/product/mega-man-dual-override-mega-man-amiibo-nintendo-switch-2/J7CX47Z648"
+      "source": "https://www.bestbuy.com/product/mega-man-dual-override-mega-man-amiibo-nintendo-switch-2/J7CX47Z648",
+      "links": [
+        "https://www.gamestop.com/consoles-hardware/nintendo-switch/nintendo-switch-amiibo/products/mega-man-dual-override-mega-man-amiibo/455555.html"
+      ]
     },
     {
       "id": "feed-amiibo-proto-man",
@@ -88,7 +104,10 @@
       "kind": "figure",
       "releaseDate": "2027-04-23",
       "status": "preorder",
-      "source": "https://www.gamestop.com/consoles-hardware/nintendo-switch/nintendo-switch-amiibo/products/mega-man-dual-override-proto-man-amiibo/455554.html"
+      "source": "https://www.gamestop.com/consoles-hardware/nintendo-switch/nintendo-switch-amiibo/products/mega-man-dual-override-proto-man-amiibo/455554.html",
+      "links": [
+        "https://www.bestbuy.com/product/mega-man-dual-override-proto-man-amiibo-nintendo-switch-2/J7CX47Z6ZV"
+      ]
     }
   ]
 }
