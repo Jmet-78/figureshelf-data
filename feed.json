@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "series": [
     {
       "id": "the-duskbloods",
@@ -57,8 +57,12 @@
       "seriesID": "the-legend-of-zelda",
       "kind": "figure",
       "releaseWindow": "2027",
-      "status": "announced",
-      "source": "https://www.nintendo.com/us/store/products/amiibo-young-link-the-legend-of-zelda-ocarina-of-time-series-127006/"
+      "status": "preorder",
+      "source": "https://www.nintendo.com/us/store/products/amiibo-young-link-the-legend-of-zelda-ocarina-of-time-series-127006/",
+      "links": [
+        "https://www.target.com/p/nintendo-amiibo-young-link-the-legend-of-zelda-ocarina-of-time-series/-/A-1013536074",
+        "https://www.gamestop.com/consoles-hardware/nintendo-switch/nintendo-switch-amiibo/products/the-legend-of-zelda-ocarina-of-time-young-link-amiibo/20037864.html"
+      ]
     },
     {
       "id": "feed-amiibo-young-zelda",
@@ -67,8 +71,12 @@
       "seriesID": "the-legend-of-zelda",
       "kind": "figure",
       "releaseWindow": "2027",
-      "status": "announced",
-      "source": "https://www.nintendo.com/us/store/products/amiibo-young-zelda-the-legend-of-zelda-ocarina-of-time-series-127007/"
+      "status": "preorder",
+      "source": "https://www.nintendo.com/us/store/products/amiibo-young-zelda-the-legend-of-zelda-ocarina-of-time-series-127007/",
+      "links": [
+        "https://www.target.com/p/nintendo-amiibo-young-zelda-the-legend-of-zelda-ocarina-of-time-series/-/A-1013536073",
+        "https://www.gamestop.com/consoles-hardware/nintendo-switch/nintendo-switch-amiibo/products/the-legend-of-zelda-ocarina-of-time-young-zelda-amiibo/20037867.html"
+      ]
     },
     {
       "id": "feed-amiibo-pteromus-duskbloods",
@@ -77,7 +85,7 @@
       "seriesID": "the-duskbloods",
       "kind": "figure",
       "releaseWindow": "2027",
-      "status": "announced",
+      "status": "preorder",
       "source": "https://www.nintendo.com/us/store/products/amiibo-pteromus-keeper-of-the-house-of-night-duskbloods-series-125235/",
       "links": [
         "https://www.gamestop.com/consoles-hardware/nintendo-switch/nintendo-switch-amiibo/products/the-duskbloods-series-pteromus-keeper-of-the-house-of-night-amiibo/451656.html"
